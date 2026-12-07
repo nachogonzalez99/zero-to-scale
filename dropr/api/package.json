@@ -15,17 +15,17 @@
     "check": "pnpm typecheck && pnpm test && pnpm contract && git diff --exit-code -- contract/"
   },
   "devDependencies": {
-    "@redocly/cli": "^2.71.2",
-    "@types/node": "^26.6.5",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@redocly/cli": "^2.87.0",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.1"
   },
   "dependencies": {
-    "@fastify/swagger": "^9.9.2",
-    "@fastify/swagger-ui": "^6.1.2",
-    "fastify": "^5.12.7",
+    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger-ui": "^6.1.5",
+    "fastify": "^5.12.8",
     "fastify-type-provider-zod": "^7.0.0",
     "zod": "^4.6.7"
   }
