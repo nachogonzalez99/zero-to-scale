@@ -28,6 +28,6 @@
     "oxlint": "^1.90.0",
     "oxlint-tsgolint": "^7.0.2005",
     "prettier": "^3.9.10",
-    "secretlint": "^13.1.0"
+    "secretlint": "^14.1.0"
   }
 }
